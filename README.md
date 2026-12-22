@@ -1,4 +1,4 @@
-```markdown
+
 # Calculator – C++
 
 ### A Simple, Modular, and Object-Oriented Calculator Implementation
@@ -47,4 +47,3 @@ The implementation follows a straightforward object-oriented approach:
 - Not an implementation focused on advanced algorithms or external dependencies.
 
 The primary focus is on demonstrating clean, structured, and maintainable C++ code through a simple implementation.
-```
